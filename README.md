@@ -159,13 +159,6 @@ Currently focused on strengthening my full-stack development skills and building
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shantanu2389&bg_color=0D1117&color=C9D1D9&line=A78BFA&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" />
 
-<<<<<<< HEAD
-<br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shantanu2389&bg_color=0D1117&color=C9D1D9&line=A78BFA&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Coding%20Journey" />
-
-=======
->>>>>>> 7115ad3924895568c99a33f7365ac3503883e1c4
 </div>
 
 ---
@@ -177,25 +170,17 @@ Currently focused on strengthening my full-stack development skills and building
 <a href="https://github.com/Shantanu2389">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<<<<<<< HEAD
+
 <a href="https://www.linkedin.com/in/shantanu-mishra-/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
+
 <a href="https://www.instagram.com/shantanumishra262/">
 <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
+
 <a href="https://x.com/shantanu_m53836">
 <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
-=======
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://www.linkedin.com/in/shantanu-mishra-/" />
-</a>
-<a href="YOUR_INSTAGRAM_URL">
-<img src="https://www.instagram.com/shantanumishra262/" />
-</a>
-<a href="YOUR_X_URL">
-<img src="https://x.com/shantanu_m53836" />
->>>>>>> 7115ad3924895568c99a33f7365ac3503883e1c4
 </a>
 
 <br/><br/>
