@@ -155,13 +155,13 @@ Currently focused on strengthening my full-stack development skills and building
 
 ## Contribution Activity
 
+
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shantanu2389&bg_color=0D1117&color=C9D1D9&line=A78BFA&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+<img width="100%" src="https://raw.githubusercontent.com/Shantanu2389/output/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
 
 </div>
 
----
 
 ## Connect With Me
 
