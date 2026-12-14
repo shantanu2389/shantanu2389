@@ -171,13 +171,13 @@ Currently focused on strengthening my full-stack development skills and building
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://www.linkedin.com/in/shantanu-mishra-/" />
 </a>
 <a href="YOUR_INSTAGRAM_URL">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+<img src="https://www.instagram.com/shantanumishra262/" />
 </a>
 <a href="YOUR_X_URL">
-<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+<img src="https://x.com/shantanu_m53836" />
 </a>
 
 <br/><br/>
