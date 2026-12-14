@@ -155,12 +155,13 @@ Currently focused on strengthening my full-stack development skills and building
 
 ## Contribution Activity
 
-
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/Shantanu2389/shantanu2389/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+<img width="100%" src="https://raw.githubusercontent.com/shantanu2389/shantanu2389/output/github-contribution-grid-snake-dark.svg?v=a6aae6a" alt="GitHub Contribution Snake" />
 
 </div>
+
+---
 
 
 ## Connect With Me
